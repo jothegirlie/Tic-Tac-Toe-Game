@@ -1,0 +1,157 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+    background-color: #FFD150;
+    margin: 0;
+    flex-direction: column;
+}
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 3px;
+}
+    
+.div2 {
+    grid-column-start: 2;
+    grid-row-start: 2;
+}
+
+.div3 {
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+
+.div4 {
+    grid-column-start: 4;
+    grid-row-start: 2;
+}
+
+.div5 {
+    grid-column-start: 2;
+    grid-row-start: 3;
+}
+
+.div6 {
+    grid-column-start: 3;
+    grid-row-start: 3;
+}
+
+.div7 {
+    grid-column-start: 4;
+    grid-row-start: 3;
+}
+
+.div8 {
+    grid-column-start: 2;
+    grid-row-start: 4;
+}
+
+.div9 {
+    grid-column-start: 3;
+    grid-row-start: 4;
+}
+
+.div10 {
+    grid-column-start: 4;
+    grid-row-start: 4;
+}
+        
+.parent > div{
+    background-color: white;
+    border:2px solid black;
+    width:200px;
+    height: 200px;
+     border:6px solid #1C0770;
+      font-family: "Jersey 10", sans-serif;
+      color: #1C0770;
+       font-size:70px;
+       display:flex;
+       justify-content: center;
+       align-items: center;
+}
+
+
+h1{
+     font-family: "Jersey 10", sans-serif;
+     font-size:120px;
+     font-weight: 100;
+     margin-bottom: 5px;
+     color: #1C0770;
+    
+}
+
+h2{
+    color: #1C0770;
+    font-family: "Jersey 10", sans-serif;
+     font-weight: 100;
+     font-size: 60px;
+     margin-bottom: 5px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24,
+  
+
+}
+
+.material-symbols-outlined{
+    color:#FFD150;
+}
+
+
+button{
+    background-color: #1C0770;
+    padding: 20px;
+margin-top:0;
+border:none;
+box-shadow: 5px 5px 10px 2px rgba(0,0,0,0.3);
+border-radius: 20px;
+}
+
+.hs , .cs {
+    color:#1C0770;
+    
+}
+
+
+.buttonski{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:50px;
+}
+
+.newgame{
+    color:#FFD150;
+     font-family: "Jersey 10", sans-serif;
+     font-size:25px;
+}
+
+
+.dialogski{
+    padding:100px;
+    background-color: #1C0770;
+    color:hsl(44, 100%, 66%);
+    box-shadow: 5px 5px 10px 2px rgba(218, 214, 4, 0.3);
+    font-family: "Jersey 10", sans-serif;
+     font-size:25px;
+     border-radius: 20px;
+}
+
+
+.human{
+   font-family: "Jersey 10", sans-serif;
+     font-size:60px;
+     font-weight: 100;
+     color: #1C0770;
+}
